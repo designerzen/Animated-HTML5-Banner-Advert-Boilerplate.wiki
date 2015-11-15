@@ -60,7 +60,14 @@ The shortcuts **#{width}** and **#{height}** are also available if you wish to u
 
 Then in command prompt run
 
-gulp scaffold
+> gulp scaffold
+
+to create both jade template files for adding in your content, and a project manifest for each size.
 
 This creates a series of Jade files that just require personalisation of content - ready for adding in your text, images and animated elements.
 
+_NB. if you just want jade (templates) or javascript manifests_
+
+> gulp templates
+
+> gulp manifest
